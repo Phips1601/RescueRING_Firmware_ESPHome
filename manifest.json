@@ -1,0 +1,15 @@
+
+{
+  "name": "rescueRING",
+  "version": "1.0.3",
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "ota": {
+        "md5": "31b8c7e9d337f2ff56e10deef1d4e799",
+        "path": "firmware/rescuering-firmware_V1.0.3.ota.bin",
+        "summary": "rescueRING Firmware 1.0.3"
+      }
+    }
+  ]
+}
